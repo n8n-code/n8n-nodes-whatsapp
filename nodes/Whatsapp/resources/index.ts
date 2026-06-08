@@ -1,0 +1,14 @@
+export { usersDescription } from './users';
+export { applicationDescription } from './application';
+export { backupRestoreDescription } from './backup-restore';
+export { businessProfileDescription } from './business-profile';
+export { profileDescription } from './profile';
+export { twoStepVerificationDescription } from './two-step-verification';
+export { registrationDescription } from './registration';
+export { contactsDescription } from './contacts';
+export { messagesDescription } from './messages';
+export { groupsDescription } from './groups';
+export { mediaDescription } from './media';
+export { healthDescription } from './health';
+export { certificatesDescription } from './certificates';
+export { defaultDescription } from './default';
