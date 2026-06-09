@@ -55,20 +55,20 @@ That's it. No configuration files. No code. It just works.
 
 | Resource | Operations |
 |----------|------------|
-| Users | POST Create-User, POST Login-User, POST Logout-User, DELETE Delete-User, GET Get-User, PUT Update-User |
-| Application | POST Set-Shards, DELETE Reset-Application-Settings, GET Get-Application-Settings, PATCH Update-Application-Settings, GET Get-Media-Providers, POST Update-Media-Providers, DELETE Delete-Media-Providers |
-| Backup Restore | POST Backup-Settings, POST Restore-Settings |
-| Business Profile | GET Get-Business-Profile, POST Update-Business-Profile |
-| Profile | GET Get-Profile-About, PATCH Update-Profile-About, GET Get-Profile-Photo, POST Update-Profile-Photo |
-| Two Step Verification | DELETE Disable-Two-Step, POST Enable-Two-Step |
-| Registration | POST Request-Code, POST Register-Account |
-| Contacts | POST Check-Contact |
-| Messages | POST Send-Message, PUT Mark-Message-As-Read |
-| Groups | GET Get-All-Groups, POST Create-Group, GET Get-Group-Info, PUT Update-Group-Info, DELETE Demote-Group-Admin, PATCH Promote-To-Group-Admin, DELETE Delete-Group-Icon, GET Get-Group-Icon-Binary, POST Set-Group-Icon, DELETE Delete-Group-Invite, GET Get-Group-Invite, POST Leave-Group, DELETE Remove-Group-Participant |
-| Media | POST Upload-Media, DELETE Delete-Media, GET Download-Media |
-| Health | GET Check-Health, GET Get-Metrics (since v2.21.3), GET Get-App-Stats, GET Get-DB-Stats, GET Get-Support-Info |
-| Certificates | POST Upload-Certificate, GET Download-CA-Certificate, DELETE Delete Webhook CA Certificate, GET Download Webhook CA Certificate, POST Upload Webhook CA Certificate |
-| Default | DELETE Delete-Profile-Photo |
+| Users | Post createuser, Post loginuser, Post logoutuser, Deleteuser, Getuser, Put updateuser |
+| Application | Post setshards, Delete resetapplicationsettings, Getapplicationsettings, Patch updateapplicationsettings, Getmediaproviders, Post updatemediaproviders, Deletemediaproviders |
+| Backup Restore | Post backupsettings, Post restoresettings |
+| Business Profile | Getbusinessprofile, Post updatebusinessprofile |
+| Profile | Getprofileabout, Patch updateprofileabout, Getprofilephoto, Post updateprofilephoto |
+| Two Step Verification | Delete disabletwostep, Post enabletwostep |
+| Registration | Post requestcode, Post registeraccount |
+| Contacts | Post checkcontact |
+| Messages | Post sendmessage, Put markmessageasread |
+| Groups | Getallgroups, Post creategroup, Getgroupinfo, Put updategroupinfo, Delete demotegroupadmin, Patch promotetogroupadmin, Deletegroupicon, Getgroupiconbinary, Post setgroupicon, Deletegroupinvite, Getgroupinvite, Post leavegroup, Delete removegroupparticipant |
+| Media | Post uploadmedia, Deletemedia, Get downloadmedia |
+| Health | Get checkhealth, Getmetrics since v2213, Getappstats, Getdbstats, Getsupportinfo |
+| Certificates | Post uploadcertificate, Get downloadcacertificate, Delete webhook ca certificate, Get download webhook ca certificate, Post upload webhook ca certificate |
+| Default | Deleteprofilephoto |
 
 ---
 
